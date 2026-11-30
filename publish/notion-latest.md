@@ -1,74 +1,66 @@
-AI Daily Intelligence · 2026-11-27 KST
+AI Daily Intelligence · 2026-11-30 한국 시간
 
-[전체 보고서](https://github.com/Alliesy/ai-daily-intelligence/blob/main/reports/2026/2026-11-27.md) · [정본 데이터](https://github.com/Alliesy/ai-daily-intelligence/blob/main/data/daily/2026/2026-11-27.json)
+[전체 보고서](https://github.com/Alliesy/ai-daily-intelligence/blob/main/reports/2026/2026-11-30.md) · [원본 데이터](https://github.com/Alliesy/ai-daily-intelligence/blob/main/data/daily/2026/2026-11-30.json)
 
-뉴스 3건 · 사업 아이디어 0건 · 구축 후보 0건
+뉴스 3건 · 사업 아이디어 0건 · 개발 검토 후보 0건
 
-DeepL이 한국어도 지원하는 음성 번역 새 버전을 내놨고, BharatGen은 문서에서 필요한 내용을 찾는 AI 파일을 공개했습니다. 하지만 실제 대화에서 번역이 얼마나 빠르고 정확한지, 한국어 문서의 금액·날짜를 얼마나 잘 읽는지는 아직 확인되지 않았습니다. 회사 발표만으로 성능을 단정하기 어렵다는 뜻입니다.
+**AI에 맡긴 예약은 식당이 확인해야 끝납니다**
 
-## 오늘의 핵심 뉴스
+영국 일부 식당은 AI의 예약 전화에 부담을 느꼈다고 말했습니다. AI가 전화를 걸었다는 기록과 식당에서 보낸 예약 확인은 다릅니다. 오픈클로 사례도 새 답장이 먼저 왔다고 해서 앞선 요청까지 끝난 것은 아님을 보여줍니다.
 
-### DeepL, 대화 중에 바로 번역…한국어도 지원
+## 오늘의 뉴스 3건
 
-**S** · DeepL이 대화 중에 말을 바로 번역하는 'Aure v2'를 공개했습니다. 한국어도 지원하며 회의·대면 상담용 서비스에 적용됩니다. 실제 대화에서의 속도와 정확도는 별도 확인이 필요합니다.
+### 1. 영국 식당에 AI 예약 전화…일부 식당은 전화 예약으로 돌아갔습니다
 
-외국어로 회의나 상담을 할 때 번역이 늦으면 대화가 자주 끊길 수 있습니다. 말뜻을 맞게 옮기는지와 함께 기다리는 시간이 얼마나 되는지도 살펴볼 필요가 있습니다. [원문](https://www.deepl.com/en/press-release/aure-v2)
+영국에서 손님을 대신해 식당에 전화하는 AI를 두고, 일부 식당이 예약을 받는 방식을 바꿨다고 가디언이 보도했습니다. AI가 대신 전화를 걸어도 식당이 예약을 받아준 것은 아니어서, 손님은 확정 내역을 확인해야 합니다. 메타의 예약 비서 뮤즈는 영국 성인에게 제공되며, 한국 출시 일정은 확인되지 않았습니다.
 
-### 문서 속 내용을 찾아주는 AI 'Patram 1.5' 파일 공개
+[출처](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)
 
-**A** · BharatGen이 문서에서 필요한 내용을 찾아 정리하는 AI 'Patram 1.5'를 공개했습니다. 개발진은 근거가 없으면 추측해 채우지 않고 답을 보류하도록 만들었다고 설명합니다. 한국어 문서에서의 정확도는 아직 확인되지 않았습니다.
+### 2. 오픈클로, 새 메시지를 보내면 첫 답이 빠지던 오류를 고쳤습니다
 
-문서에서 금액이나 날짜를 잘못 읽으면 뒤의 업무도 틀어질 수 있습니다. AI가 확실하지 않은 내용을 채워 넣는지, 사람이 확인할 수 있도록 답을 보류하는지 함께 살펴봐야 합니다. [원문](https://bharatgen.com/blogs/introducing-patram-1-5/)
+내 컴퓨터나 서버에 설치하는 AI 비서 오픈클로가, 작업 중 새 메시지를 보내면 첫 답변이 빠지던 오류를 고쳤다고 밝혔습니다. 한 대화에서 요청을 이어 보내는 기존 사용자에게 해당하는 변경입니다. 정식 업데이트는 이미 내려받을 수 있지만, 연결한 AI 서비스의 이용료는 별도일 수 있습니다.
 
-### 고객 의견을 분석하는 XEBO.ai, 1,050만 달러 투자 계약
+[출처](https://docs.openclaw.ai/releases/2026.11.12)
 
-**A** · 투자사 EGF가 고객 의견을 분석하는 회사 XEBO.ai에 1,050만 달러를 투자하는 계약을 맺었습니다. XEBO.ai는 고객 통화와 온라인에서 남긴 반응까지 분석하도록 제품을 넓힐 계획입니다. 실제 투자금 지급 여부는 확인되지 않았습니다.
+### 3. AI가 할 일을 화면에서 조립하는 오픈AI 도구, 11월 30일 종료 예정
 
-고객 의견을 정리하는 AI 제품에도 투자금이 들어가는 사례입니다. 이번 계약 하나만으로 관련 시장 전체가 성장한다고 판단할 수는 없습니다. [원문](https://www.egf.gov.ae/en/news/emirates-growth-fund-invests-%2410.5-million-in-uae-built-ai-company-xebo.ai)
+오픈AI는 AI가 할 일을 화면에서 순서대로 조립하는 도구 ‘에이전트 빌더’를 11월 30일에 종료할 예정입니다. 이 도구로 만든 업무가 있다면 다른 곳으로 옮겨야 하지만, 일반 챗GPT가 종료되는 것은 아닙니다. 기존 사용자의 전환 기간은 안내돼 있으나, 한국 시간으로 몇 시에 닫히는지와 실제 종료 여부는 확인되지 않았습니다.
 
-## Business Radar
+[출처](https://developers.openai.com/api/docs/guides/agent-builder)
 
-오늘은 강한 사업 기회 신호 없음. 다국어 상담과 문서 검토는 검증할 문제지만, 한국 소규모팀의 반복 수요·지불 의향을 보여주는 근거는 부족하다.
+## 사업 아이디어
 
-## AI Tool Radar
+오늘은 강한 사업 기회 신호 없음. 식당 사례만으로 한국 소규모 매장의 반복 불편이나 비용을 내고 해결할 의향까지 확인할 수는 없었습니다.
 
-- [DeepL Aure v2](https://www.deepl.com/en/press-release/aure-v2) · ★★★★ — 한국어를 포함해 실시간 음성 번역을 지원한다. 공개 샘플 회화에서 지연과 전문용어 오류를 따로 측정한다.
-- [Patram 1.5](https://huggingface.co/bharatgenai/Patram1.5-7B) · ★★★★ — 문서 추출을 지원하는 공개 가중치 모델이다. 누락·번짐이 있는 합성 양식으로 잘못 채운 필드와 답변 유보를 각각 센다.
+## 써볼 도구
 
-## Community Pulse
+- [오픈클로](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12) — 추가 메시지를 보낼 때 첫 답변이 빠지던 문제를 수정했습니다. 이미 쓰는 사람이라면 설치한 버전을 먼저 확인할 만합니다.
 
-- [Reddit · 단일 GPU 비교](https://www.reddit.com/r/LocalLLM/comments/1y64y04/ran_prismmls_ternary_bonsai_25_27b_on_a_single/) — 사용자 1명이 Bonsai 2.5의 디코딩 속도와 에이전트 작업 통과율 사이의 차이를 보고했다. 비교 런타임 빌드는 같지 않았다.
-- [Reddit · 하드웨어별 실험](https://www.reddit.com/r/llamacpp/comments/1y6dnxw/ternary_bonsai_25_27b_on_a_mac_mini_m2_pro_134_20/) — 한 사용자가 M2 Pro에서 Bonsai 2.5 실행을 시험했다. 일반 하드웨어 성능으로 확대 해석할 수 없다.
-- [Reddit · 포맷과 효율](https://www.reddit.com/r/LocalLLaMA/comments/1y4mech/prismmlternarybonsai2527bgguf_hugging_face/) — LocalLLaMA에서 Bonsai 2.5 모델 카드와 삼진 양자화 선택을 논의했다.
+## 이용자 이야기
 
-## AI Skill of the Day
+- [AI 예약 전화의 책임](https://www.reddit.com/r/technology/comments/1y8hqmn/i_told_it_to_never_call_me_again_ai_bots/) — 영국 식당 보도를 두고, 사람이 부탁한 예약 전화와 예약 자리를 대량으로 잡는 프로그램을 구분해야 한다는 의견이 나왔습니다.
+- [전화로 돌아가는 식당](https://www.reddit.com/r/unitedkingdom/comments/1y7mi8c/i_told_it_to_never_call_me_again_ai_bots_wreak/) — 영국 이용자 토론에서 예약 서비스가 편리하다는 의견과 식당이 떠안는 부담에 대한 우려가 함께 나왔습니다.
+- [오픈클로 수정판 공유](https://www.reddit.com/r/openclaw/comments/1y8szmo/openclaw_20261111_and_20261112_patch_releases_are/) — 오픈클로 이용자 게시판에서 새 버전 두 개의 수정 내역을 공유했습니다. 실제 체감에 대한 충분한 후기는 아닙니다.
 
-**문서 AI의 답변 유보 평가** — 추출한 날짜·금액을 사람이 검토하거나 후속 업무 시스템에 전달할 때.
+## 오늘의 활용법
 
-정답이 있는 양식과 필드를 의도적으로 가린 양식을 섞어 정답률, 잘못 채운 비율, 검토 대기 비율을 따로 기록한다.
+**예약 요청과 예약 확정 구분하기**
 
-> 필드별 값과 근거가 보이는 위치를 제시해. 근거가 없거나 읽을 수 없으면 값을 만들지 말고 검토 대기로 표시해.
+AI에 식당이나 숙소 예약을 부탁할 때. AI가 전화를 걸거나 양식을 보냈다는 기록과, 날짜·인원이 적힌 예약 확인을 따로 봅니다.
 
-## Worth Reading
+> 이용 가능 여부만 찾아줘. 내 확인 전에는 예약하거나 결제하지 마. 이미 접수된 요청이 있다면 확정된 것과 답을 기다리는 것을 나눠 알려줘.
 
-- Paper · [OCRBench v2](https://arxiv.org/abs/2501.00321) — 문서 인식 능력을 여러 작업으로 나눠 평가하는 배경 자료.
-- GitHub · [PrismML Bonsai demo의 모델 포맷](https://github.com/PrismML-Eng/Bonsai-demo/blob/main/MODEL-FORMATS.md) — 같은 모델도 실행 형식과 런타임 지원이 다를 수 있음을 확인.
-- YouTube · [DeepL Voice Spring Launch 데모](https://www.youtube.com/watch?v=3dqlJ-yxYvM) — 실시간 음성 번역의 기존 제품 흐름을 보는 배경 영상으로, Aure v2 독립 시험은 아니다.
-- Blog · [Introducing Patram 1.5](https://bharatgen.com/blogs/introducing-patram-1-5/) — 답변 유보와 추출 기능을 개발진이 어떻게 정의했는지 확인.
+## 더 읽고 볼 자료
 
-## Today's Insight
+- [AI가 대신 쇼핑할 때 어떤 가격을 고르는지 살핀 연구](https://arxiv.org/abs/2609.28372) — 실험에서 AI가 단위 가격을 계산하는 데 필요한 정보를 건너뛴 경우를 살펴봅니다. 실제 쇼핑 전체를 뜻하지는 않습니다.
+- [오픈클로 11월 29일 수정판](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12) — 버전 이름과 실제 공개 날짜가 다를 수 있어, 이 페이지에서 갱신 여부를 확인할 수 있습니다.
+- [메타의 뮤즈 사용 예시](https://www.youtube.com/watch?v=ORNMTHvC45o) — 제작사가 보여주는 예시입니다. 한국 제공 여부나 예약 성공률을 보여주는 자료는 아닙니다.
+- [메타가 설명한 뮤즈의 영국 이용 조건](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/) — 구매나 이메일 발송 전에 어떤 확인이 필요한지 설명합니다.
 
-AI 번역과 문서 읽기, 실제로 얼마나 잘되는지는 따로 확인해야 합니다
+## 확인하지 못한 점
 
-## 확인 범위
-
-- INSUFFICIENT_STRONG_NEWS: 근거를 확인한 주요 사건 3건만 선별.
-- DeepL 지연 개선 및 Patram 성능의 독립 실측은 미확인. XEBO.ai 투자 납입 완료는 미확인.
-- XEBO.ai 원문은 발표일만 명시해 연구 패킷 시각은 날짜 기준의 표기값입니다.
-- 커뮤니티는 로컬 모델에 관한 소수 Reddit 사례로 제한됩니다.
-- Notion Latest 본문 전체 교체 승인 대기로 미갱신.
-
-## 추적 질문
-
-[지역 특화 문서 모델](https://bharatgen.com/blogs/introducing-patram-1-5/): 한국어 양식에서 필드 정확도와 유보 정확도는 기존 OCR 대비 어떤가?
+- 확인 기준을 충족한 뉴스는 3건입니다.
+- 뮤즈의 한국 출시 일정과 영국 식당 사례의 전체 규모는 확인되지 않았습니다.
+- 오픈클로 수정의 실제 효과는 직접 시험하지 않았습니다. 오픈AI의 종료 시각과 실제 종료 여부도 확인되지 않았습니다.
+- Notion은 기존 본문을 모두 바꾸는 데 대한 승인이 없어 그대로 두었습니다.
 

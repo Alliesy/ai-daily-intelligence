@@ -1,8 +1,6 @@
 {
-  "date_kst": "2026-11-27",
-  "status": "partial",
-  "data_path": "data/daily/2026/2026-11-27.json",
-  "report_path": "reports/2026/2026-11-27.md",
-  "generated_at": "2026-11-27T00:39:38.342Z",
-  "partial_failure": "notion_publish"
+  "date_kst": "2026-11-30",
+  "data_path": "data/daily/2026/2026-11-30.json",
+  "report_path": "reports/2026/2026-11-30.md",
+  "status": "partial"
 }
