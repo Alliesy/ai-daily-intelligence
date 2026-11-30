@@ -7,19 +7,20 @@
     "확인 기준을 충족한 뉴스는 3건입니다.",
     "뮤즈의 한국 출시 일정과 영국 식당 사례의 전체 규모는 확인되지 않았습니다.",
     "오픈클로 수정의 실제 효과는 직접 시험하지 않았습니다. 오픈AI의 종료 시각과 실제 종료 여부도 확인되지 않았습니다.",
-    "Notion은 기존 본문을 모두 바꾸는 데 대한 승인이 없어 그대로 두었습니다."
+    "Notion은 기존 본문을 모두 바꾸는 데 대한 승인이 없어 그대로 두었습니다.",
+    "11월 30일 편집 재검토: 일반 독자용 주요 소식은 식당 예약 1건입니다. 기존 사용자 대상 오류 수정·종료 안내 2건은 보존하되 Top에서 제외했습니다."
   ],
   "news": [
     {
       "event_key": "meta-muse-uk-restaurant-reservations-followup-2026-11-28",
-      "title": "영국 식당에 AI 예약 전화…일부 식당은 전화 예약으로 돌아갔습니다",
+      "title": "AI가 식당 예약까지 대신하자, 일부 영국 식당이 예약 방식을 바꿨습니다",
       "importance": "S",
-      "one_line_summary": "영국에서 손님을 대신해 식당에 전화하는 AI를 두고, 일부 식당이 예약을 받는 방식을 바꿨다고 가디언이 보도했습니다. AI가 대신 전화를 걸어도 식당이 예약을 받아준 것은 아니어서, 손님은 확정 내역을 확인해야 합니다. 메타의 예약 비서 뮤즈는 영국 성인에게 제공되며, 한국 출시 일정은 확인되지 않았습니다.",
+      "one_line_summary": "손님 대신 식당에 전화해 예약하는 AI가 등장했습니다. 그런데 영국 일부 식당은 AI 예약에 부담을 느끼며 예약 방식을 바꿨다고 가디언이 보도했습니다. 메타의 AI 비서 뮤즈는 영국 성인이 쓸 수 있으며, 한국 출시 일정은 확인되지 않았습니다.",
       "impact": "AI가 대신 전화를 걸어도 식당이 예약을 받아준 것은 아니어서, 손님은 확정 내역을 확인해야 합니다.",
       "original_url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
       "key_quote": "Muse, Meta’s personal AI agent, is now available to adults in the UK.",
       "quote_translation": "메타의 개인 AI 비서 뮤즈를 영국 성인이 이제 사용할 수 있습니다.",
-      "summary": "영국에서 손님을 대신해 식당에 전화하는 AI를 두고, 일부 식당이 예약을 받는 방식을 바꿨다고 가디언이 보도했습니다. AI가 대신 전화를 걸어도 식당이 예약을 받아준 것은 아니어서, 손님은 확정 내역을 확인해야 합니다. 메타의 예약 비서 뮤즈는 영국 성인에게 제공되며, 한국 출시 일정은 확인되지 않았습니다. 메타는 11월 23일 영국 성인에게 뮤즈를 공개했습니다. 11월 28일 가디언은 AI 예약 전화를 받은 식당 사례를 보도했습니다. 보도에 나온 모든 전화가 뮤즈에서 걸려왔는지는 확인되지 않았습니다.",
+      "summary": "손님 대신 식당에 전화해 예약하는 AI가 등장했습니다. 그런데 영국 일부 식당은 AI 예약에 부담을 느끼며 예약 방식을 바꿨다고 가디언이 보도했습니다. 메타의 AI 비서 뮤즈는 영국 성인이 쓸 수 있으며, 한국 출시 일정은 확인되지 않았습니다. 메타는 11월 23일 영국 성인에게 뮤즈를 공개했습니다. 11월 28일 가디언은 AI 예약 전화를 받은 식당 사례를 보도했습니다. 보도에 나온 모든 전화가 뮤즈에서 걸려왔는지는 확인되지 않았습니다. 예약을 맡긴 사람은 AI가 전화를 걸었다는 기록과 식당이 날짜·인원을 확인한 내역을 구분해야 합니다.",
       "why_it_matters": "AI가 대신 전화를 걸어도 식당이 예약을 받아준 것은 아니어서, 손님은 확정 내역을 확인해야 합니다.",
       "industry_mood": {
         "확인한 내용": "가디언이 식당 관계자를 직접 인터뷰했습니다. 일부 사례를 영국 식당 전체의 반응으로 볼 수는 없습니다."
@@ -70,8 +71,8 @@
     },
     {
       "event_key": "openclaw-missing-first-reply-fix-2026-11-29",
-      "title": "오픈클로, 새 메시지를 보내면 첫 답이 빠지던 오류를 고쳤습니다",
-      "importance": "S",
+      "title": "쓰던 사람은 확인 · 오픈클로, 새 메시지를 보내면 첫 답이 빠지던 오류를 고쳤습니다",
+      "importance": "B",
       "one_line_summary": "내 컴퓨터나 서버에 설치하는 AI 비서 오픈클로가, 작업 중 새 메시지를 보내면 첫 답변이 빠지던 오류를 고쳤다고 밝혔습니다. 한 대화에서 요청을 이어 보내는 기존 사용자에게 해당하는 변경입니다. 정식 업데이트는 이미 내려받을 수 있지만, 연결한 AI 서비스의 이용료는 별도일 수 있습니다.",
       "impact": "한 대화에서 요청을 이어 보내는 기존 사용자에게 해당하는 변경입니다.",
       "original_url": "https://docs.openclaw.ai/releases/2026.11.12",
@@ -135,13 +136,13 @@
           "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
           "https://cellcog.ai/blog/openclaw-2-0/"
         ],
-        "top_eligible": true
+        "top_eligible": false
       }
     },
     {
       "event_key": "openai-agent-builder-scheduled-shutdown-2026-11-30",
-      "title": "AI가 할 일을 화면에서 조립하는 오픈AI 도구, 11월 30일 종료 예정",
-      "importance": "S",
+      "title": "쓰던 사람은 확인 · AI가 할 일을 화면에서 조립하는 오픈AI 도구, 11월 30일 종료 예정",
+      "importance": "B",
       "one_line_summary": "오픈AI는 AI가 할 일을 화면에서 순서대로 조립하는 도구 ‘에이전트 빌더’를 11월 30일에 종료할 예정입니다. 이 도구로 만든 업무가 있다면 다른 곳으로 옮겨야 하지만, 일반 챗GPT가 종료되는 것은 아닙니다. 기존 사용자의 전환 기간은 안내돼 있으나, 한국 시간으로 몇 시에 닫히는지와 실제 종료 여부는 확인되지 않았습니다.",
       "impact": "이 도구로 만든 업무가 있다면 다른 곳으로 옮겨야 하지만, 일반 챗GPT가 종료되는 것은 아닙니다.",
       "original_url": "https://developers.openai.com/api/docs/guides/agent-builder",
@@ -205,7 +206,7 @@
           "https://developers.openai.com/api/docs/deprecations",
           "https://founden.ai/articles/openai-agent-builder-ends-nov-30-2026-move-your-agents"
         ],
-        "top_eligible": true
+        "top_eligible": false
       }
     }
   ],
@@ -272,20 +273,6 @@
     "practical_example": "AI가 전화를 걸거나 양식을 보냈다는 기록과, 날짜·인원이 적힌 예약 확인을 따로 봅니다.",
     "prompt_example": "이용 가능 여부만 찾아줘. 내 확인 전에는 예약하거나 결제하지 마. 이미 접수된 요청이 있다면 확정된 것과 답을 기다리는 것을 나눠 알려줘."
   },
-  "todays_insight": "AI가 전화를 걸었다는 기록만으로 예약이 끝났다고 보지 마세요. 식당이 보낸 날짜와 인원 확인을 따로 보세요.",
-  "morning_paper": {
-    "insight_headline": "AI에 맡긴 예약은 식당이 확인해야 끝납니다",
-    "insight_summary": "영국 일부 식당은 AI의 예약 전화에 부담을 느꼈다고 말했습니다. AI가 전화를 걸었다는 기록과 식당에서 보낸 예약 확인은 다릅니다. 오픈클로 사례도 새 답장이 먼저 왔다고 해서 앞선 요청까지 끝난 것은 아님을 보여줍니다.",
-    "insight_method": "cross_event_signal_v1",
-    "evidence_event_keys": [
-      "meta-muse-uk-restaurant-reservations-followup-2026-11-28",
-      "openclaw-missing-first-reply-fix-2026-11-29"
-    ],
-    "top_event_keys": [
-      "meta-muse-uk-restaurant-reservations-followup-2026-11-28",
-      "openclaw-missing-first-reply-fix-2026-11-29",
-      "openai-agent-builder-scheduled-shutdown-2026-11-30"
-    ]
-  },
+  "todays_insight": "손님 대신 전화하는 AI, 식당은 반가울까요? 식당에 전화하기 번거로울 때, AI가 대신 예약해 준다면 편하겠죠. 하지만 영국에서는 이런 예약 전화를 부담스럽게 여기는 일부 식당의 이야기가 보도됐습니다. 손님의 수고를 덜어주는 AI를 식당은 어떻게 받아들이는지 살펴봤어요.",
   "build_candidate": null
 }

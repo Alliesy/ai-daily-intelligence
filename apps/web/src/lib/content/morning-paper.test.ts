@@ -44,6 +44,26 @@ describe("Morning Paper selection", () => {
     expect(evidence.officialSourceCount).toBe(1);
   });
 
+  test("labels legacy single-story evidence as the whole briefing inventory", () => {
+    const source = { title: "", publisher: "Publisher", url: "https://example.com", sourceType: "article" as const, authority: "independent" as const, verificationStatus: "corroborated" as const, publishedAt: null, thumbnailUrl: null, isPrimary: false, evidenceGroup: "restaurant-interviews" };
+    const value = briefing([
+      event("restaurant", "S", [{ ...source, id: "lead-source" }]),
+      event("patch", "B", [{ ...source, id: "patch-source", evidenceGroup: "patch" }]),
+      event("shutdown", "B", [{ ...source, id: "shutdown-source", authority: "official" }]),
+    ]);
+    value.todaysInsight = "손님 대신 전화하는 AI, 식당은 반가울까요? 일부 식당은 부담스럽다고 말했습니다.";
+    const paper = buildMorningPaper(value);
+    expect(paper.headline).toBe("손님 대신 전화하는 AI, 식당은 반가울까요?");
+    expect(paper.topEvents.map((item) => item.id)).toEqual(["restaurant"]);
+    expect(paper.evidence.events.map((item) => item.id)).toEqual(["restaurant", "patch", "shutdown"]);
+    expect(paper.evidence.eventCount).toBe(3);
+    expect(paper.evidence.independentSourceCount).toBe(2);
+    expect(paper.evidence.officialSourceCount).toBe(1);
+    expect(paper.evidenceHeading).toBe("오늘 브리핑의 자료");
+    expect(paper.evidenceEventLabel).toBe("수록 뉴스");
+    expect(paper.insightMethod).toBeNull();
+  });
+
   test("shows zero or one explicitly eligible opportunity", () => {
     expect(selectTodayOpportunity(briefing([], [opportunity("legacy", false, true)]))).toBeNull();
     expect(selectTodayOpportunity(briefing([], [opportunity("legacy", false, true), opportunity("eligible", true)]))?.id).toBe("eligible");
@@ -54,6 +74,8 @@ describe("Morning Paper selection", () => {
     value.morningPaper = { insightHeadline: "명시적 헤드라인", insightSummary: "명시적 설명", insightMethod: "cross_event_signal_v1", evidenceEventKeys: ["a"], topEventKeys: ["a"] };
     const paper = buildMorningPaper(value);
     expect(paper.headline).toBe("명시적 헤드라인");
+    expect(paper.evidenceHeading).toBe("이 인사이트의 근거");
+    expect(paper.evidenceEventLabel).toBe("근거 뉴스");
     expect(paper.topEvents.map((item) => item.id)).toEqual(["a"]);
     expect(paper.evidence.eventCount).toBe(1);
   });
