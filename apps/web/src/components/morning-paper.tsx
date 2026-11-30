@@ -67,10 +67,10 @@ export function MorningPaper({ briefing, isArchive = false }: { briefing: Briefi
             <h1 id="morning-headline" className="mt-5 max-w-[820px] text-balance font-serif text-[2.15rem] font-semibold leading-[1.32] tracking-[-0.04em] sm:text-[3rem] lg:text-[3.45rem]">{paper.headline}</h1>
             {paper.summary && <p className="mt-6 max-w-3xl text-[15px] leading-7 text-stone-600 sm:text-base">{paper.summary}</p>}
           </div>
-          <aside aria-label="인사이트 근거" className="self-end border-l border-stone-300 pl-6">
-            <p className="text-xs font-semibold text-stone-800">이 인사이트의 근거</p>
+          <aside aria-label={paper.evidenceHeading} className="self-end border-l border-stone-300 pl-6">
+            <p className="text-xs font-semibold text-stone-800">{paper.evidenceHeading}</p>
             <dl className="mt-5 space-y-4 text-sm">
-              <div className="flex items-center justify-between gap-4"><dt className="flex items-center gap-2 text-stone-600"><FileText className="size-4" />근거 Event</dt><dd className="font-semibold">{paper.evidence.eventCount}건</dd></div>
+              <div className="flex items-center justify-between gap-4"><dt className="flex items-center gap-2 text-stone-600"><FileText className="size-4" />{paper.evidenceEventLabel}</dt><dd className="font-semibold">{paper.evidence.eventCount}건</dd></div>
               <div className="flex items-center justify-between gap-4"><dt className="flex items-center gap-2 text-stone-600"><Globe2 className="size-4" />독립 근거군</dt><dd className="font-semibold">{paper.evidence.hasIndependentClassification ? `${paper.evidence.independentSourceCount}개` : "분류 전"}</dd></div>
               <div className="flex items-center justify-between gap-4"><dt className="flex items-center gap-2 text-stone-600"><Building2 className="size-4" />공식 출처</dt><dd className="font-semibold">{paper.evidence.officialSourceCount}개</dd></div>
             </dl>

@@ -71,6 +71,8 @@ export function buildMorningPaper(briefing: BriefingDto) {
     headline: briefing.morningPaper?.insightHeadline.trim() || legacy.headline,
     summary: briefing.morningPaper?.insightSummary.trim() || legacy.summary,
     insightMethod: briefing.morningPaper?.insightMethod ?? null,
+    evidenceHeading: briefing.morningPaper ? "이 인사이트의 근거" : "오늘 브리핑의 자료",
+    evidenceEventLabel: briefing.morningPaper ? "근거 뉴스" : "수록 뉴스",
     evidence: buildInsightEvidence(briefing),
     topEvents: selectTopEvents(briefing),
     opportunity: selectTodayOpportunity(briefing),
