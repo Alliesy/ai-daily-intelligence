@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "date_kst": "2026-12-01",
+  "generated_at": "2026-12-01T09:35:35+09:00",
+  "status": "partial",
+  "warnings": [
+    "검증 기준을 충족한 뉴스 3건을 선정했습니다. 주요 소식은 2건이며, 설치가 필요한 도구 소식 1건은 별도 안내로 실었습니다.",
+    "구글의 한국 계정 제공 날짜와 기존 기록의 처리 방식은 이번 발표에서 확인되지 않았습니다.",
+    "시드 오디오의 한국 계정 제공 범위·무료 사용량·한국어 더빙 품질은 독립적으로 확인되지 않았습니다.",
+    "클립스트랄의 한국어 검색 품질과 일반 장비 성능은 독립적으로 확인되지 않았습니다.",
+    "이번 소식에 관한 Hacker News·X·Product Hunt의 이용자 반응은 확인 가능한 자료가 부족해 일반화하지 않았습니다.",
+    "partial_failure: notion_publish — Notion 최신 페이지는 기존 본문을 통째로 바꾸는 데 필요한 승인이 없어 갱신하지 않았습니다. 이번 날짜의 기록은 GitHub에서 볼 수 있습니다."
+  ],
+  "news": [
+    {
+      "event_key": "google-search-history-ai-training-choice-2026-11-30",
+      "title": "구글, 검색 기록은 남기고 AI 학습에만 쓰지 않는 설정을 내놓습니다",
+      "one_line_summary": "구글이 검색·지도·쇼핑 기록을 계속 저장하되, 앞으로의 기록은 새 답이나 글을 만드는 AI를 훈련하는 데 쓰지 않도록 하는 설정을 발표했습니다. 기록을 다시 찾아보려는 이용자도 저장을 끌 필요 없이 따로 선택할 수 있게 됩니다. 전 세계에 몇 달에 걸쳐 제공되며, 한국 계정에서 언제 보일지는 발표하지 않았습니다.",
+      "impact": "검색 기록을 저장할지와 앞으로의 기록을 AI 훈련에 쓰도록 둘지를 따로 결정할 수 있게 됩니다.",
+      "original_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "key_quote": "opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models",
+      "quote_translation": "앞으로 구글 검색·지도·쇼핑을 포함한 검색 서비스에서 한 활동을 생성형 AI 훈련에 쓰지 않도록 선택할 수 있습니다.",
+      "why_it_matters": "기록을 다시 보고 싶지만 AI 훈련에는 쓰고 싶지 않은 사람은 둘 중 하나를 포기할 필요가 줄어듭니다.",
+      "industry_mood": {
+        "보도": "테크크런치는 기록 저장과 AI 훈련을 따로 정할 수 있다는 점을 짚었습니다. 한국 계정에서 켜고 끈 결과를 독립적으로 확인한 것은 아닙니다.",
+        "이용자 반응": "이전 레딧 토론에서는 어떤 사진과 음성이 저장되는지에 대한 우려가 나왔습니다. 이번 설정을 실제로 사용한 후기는 아닙니다."
+      },
+      "outlook": "한국 계정에서 설정이 보이기 시작하면 어떤 서비스 활동에 적용되는지, 과거 기록은 별도로 어떻게 관리하는지 확인할 필요가 있습니다.",
+      "business_opportunity": "이 소식만으로 유료 개인정보 관리 도구를 찾는 수요를 확인할 수 없어 사업 아이디어로 선정하지 않았습니다.",
+      "tags": [
+        "Google",
+        "개인정보",
+        "검색"
+      ],
+      "sources": [
+        {
+          "title": "We're rolling out a new model training control for Search Services History",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "publisher": "Google",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "evidence_group": "google-search-control-announcement",
+          "verification_status": "verified"
+        },
+        {
+          "title": "Google backtracks on controversial AI training policy",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "publisher": "TechCrunch",
+          "published_at": "2026-11-30",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "evidence_group": "techcrunch-search-control-report",
+          "verification_status": "corroborated"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "구글 검색·지도·쇼핑을 쓰는 사람",
+        "reader_benefit": "검색 기록 저장과 AI 훈련 사용을 별개로 선택할 수 있습니다.",
+        "evidence_urls": [
+          "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        ],
+        "top_eligible": true
+      },
+      "summary": "구글이 검색·지도·쇼핑 기록을 계속 저장하되, 앞으로의 기록은 새 답이나 글을 만드는 AI를 훈련하는 데 쓰지 않도록 하는 설정을 발표했습니다. 기록을 다시 찾아보려는 이용자도 저장을 끌 필요 없이 따로 선택할 수 있게 됩니다. 전 세계에 몇 달에 걸쳐 제공되며, 한국 계정에서 언제 보일지는 발표하지 않았습니다. 이 변경은 앞으로의 활동을 대상으로 합니다. 구글은 이미 AI 훈련에 쓰인 기록을 되돌리거나, 이 설정으로 예전 기록이 삭제된다고 밝히지 않았습니다. 새 메뉴가 보이는지는 구글 계정의 ‘검색 서비스 기록’ 화면에서 확인할 수 있습니다.",
+      "importance": "S"
+    },
+    {
+      "event_key": "bytedance-seed-audio-15-dreamina-2026-11-30",
+      "title": "찍어둔 영상에 대사와 효과음을 붙이는 AI가 나왔습니다",
+      "one_line_summary": "바이트댄스가 영상을 보고 대사·효과음·음악을 만드는 도구를 공개했습니다. 영상을 편집하는 사람은, 예를 들어 문이 닫히는 순간에 맞춰 효과음 초안을 만들 수 있습니다. 드리미나에서 제공한다고 회사가 밝혔지만, 한국 계정의 제공 범위와 무료 사용량은 확인되지 않았습니다.",
+      "impact": "영상에 넣을 소리의 초안을 만들고, 일부 소리를 따로 빼서 편집할 수 있습니다.",
+      "original_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+      "key_quote": "Seed Audio 1.5 can now generate dialogue, sound effects, and music directly from a reference video.",
+      "quote_translation": "시드 오디오 1.5는 참고 영상에서 대사, 효과음, 음악을 직접 만들 수 있습니다.",
+      "why_it_matters": "영상 편집자가 장면과 소리가 맞는지 확인하는 일은 남지만, 소리 초안을 만드는 방법이 하나 더 생겼습니다.",
+      "industry_mood": {
+        "제품 안내": "별도 보도는 캡컷이 공식 소셜 계정에서도 공개를 알렸다고 전했습니다. 앱·계정별 제공 범위를 확인한 결과는 아닙니다.",
+        "품질 확인": "회사 비교 평가는 자체 시험입니다. 한국어 더빙이나 소리 분리 품질을 확인한 독립 시험은 찾지 못했습니다."
+      },
+      "outlook": "짧은 영상 편집에 도움이 되는지는 소리가 장면과 얼마나 잘 맞는지, 수정 작업이 얼마나 남는지에 달려 있습니다.",
+      "business_opportunity": "반복되는 편집 불편이 실제 구매로 이어진다는 근거가 부족해 사업 아이디어로 선정하지 않았습니다.",
+      "tags": [
+        "ByteDance",
+        "영상 편집",
+        "AI 음성"
+      ],
+      "sources": [
+        {
+          "title": "Introducing Seed Audio 1.5: Audio Creation for Professional Production",
+          "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+          "publisher": "ByteDance Seed",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "evidence_group": "bytedance-seed-audio-15",
+          "verification_status": "verified"
+        },
+        {
+          "title": "Official Seedaudio 1.5: Complete AI Audio Generator",
+          "url": "https://dreamina.capcut.com/ai-model/seedaudio-1-5",
+          "publisher": "Dreamina",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "documentation",
+          "authority": "official",
+          "evidence_group": "bytedance-seed-audio-15",
+          "verification_status": "verified"
+        },
+        {
+          "title": "CapCut can now write a whole soundtrack for your video from one prompt",
+          "url": "https://www.goaeon.com/read/capcut-seed-audio/",
+          "publisher": "Goaeon",
+          "published_at": "2026-11-30",
+          "tier": "C",
+          "source_type": "article",
+          "authority": "analysis",
+          "evidence_group": "bytedance-seed-audio-15",
+          "verification_status": "corroborated"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "짧은 영상이나 강의 영상을 만드는 사람",
+        "reader_benefit": "영상에 맞는 소리의 초안을 새 도구로 만들 수 있습니다.",
+        "evidence_urls": [
+          "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+          "https://dreamina.capcut.com/ai-model/seedaudio-1-5"
+        ],
+        "top_eligible": true
+      },
+      "summary": "바이트댄스가 영상을 보고 대사·효과음·음악을 만드는 도구를 공개했습니다. 영상을 편집하는 사람은, 예를 들어 문이 닫히는 순간에 맞춰 효과음 초안을 만들 수 있습니다. 드리미나에서 제공한다고 회사가 밝혔지만, 한국 계정의 제공 범위와 무료 사용량은 확인되지 않았습니다. 제품 발표에 따르면 목소리·효과음·주변 소리를 따로 편집할 수 있고, 한 번에 최대 6분 분량의 소리를 만들 수 있습니다. 회사는 30개가 넘는 언어로 더빙할 수 있다고 밝혔지만, 개별 계정의 한국어 지원과 사용량은 확인되지 않았습니다. 사람의 목소리나 다른 사람이 만든 영상은 사용 허락이 있는 자료로 시험하는 편이 안전합니다. 드리미나 웹사이트는 무료 체험을 안내하며, 최종 요금과 결제 조건은 로그인 후 확인하라고 안내합니다.",
+      "importance": "A"
+    },
+    {
+      "event_key": "mistral-clipstral-photos-video-search-2026-11-30",
+      "title": "파일 이름을 몰라도 사진과 영상을 찾는 AI가 공개됐습니다",
+      "one_line_summary": "미스트랄이 문장으로 관련 사진과 영상 조각을 찾는 데 쓸 AI 파일과 예제 코드를 공개했습니다. 자료가 많아 파일 이름만으로 찾기 어려운 사람에게 도움이 될 수 있습니다. 내려받아 쓸 수 있지만 바로 쓰는 앱은 아니며, 한국어 검색 품질은 독립적으로 확인되지 않았습니다.",
+      "impact": "사진·영상 검색을 직접 만드는 소규모 팀에 공개된 선택지가 하나 늘었습니다.",
+      "original_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "key_quote": "The weights and the inference code are available on Hugging Face under the Apache 2.0 licence",
+      "quote_translation": "AI를 실행하는 데 필요한 파일과 코드를 허깅페이스에서 아파치 2.0 이용 조건으로 받을 수 있습니다.",
+      "why_it_matters": "영상에 파일 이름이나 설명을 미리 붙이지 않아도 ‘비 오는 창가’처럼 장면을 설명해 관련 자료를 찾는 기능을 만들 수 있습니다.",
+      "industry_mood": {
+        "레딧": "공개 링크를 공유한 글에서 기존 검색용 AI와 얼마나 차이가 나는지 묻는 댓글이 있었습니다. 실제 성능을 검증한 결과는 아닙니다."
+      },
+      "outlook": "한국어 표현과 보유 장비에서 얼마나 잘 돌아가는지는 공개 예제로 따로 시험해야 합니다.",
+      "business_opportunity": "영상 자료를 찾는 불편만으로는 기존 도구를 바꿀 의향이나 돈을 낼 고객을 확인할 수 없어 사업 아이디어로 선정하지 않았습니다.",
+      "tags": [
+        "Mistral",
+        "사진·영상 검색",
+        "오픈소스"
+      ],
+      "sources": [
+        {
+          "title": "Introducing Mistral Multimodal Embed",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "publisher": "Mistral AI",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "evidence_group": "mistral-clipstral-release",
+          "verification_status": "verified"
+        },
+        {
+          "title": "Mistral Multimodal Embed - Clipstral",
+          "url": "https://github.com/mistralai/mistral-multimodal-embed",
+          "publisher": "Mistral AI",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "github",
+          "authority": "official",
+          "evidence_group": "mistral-clipstral-release",
+          "verification_status": "verified"
+        },
+        {
+          "title": "Mistral-Multimodal-Embed-1B",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "publisher": "Mistral AI",
+          "published_at": "2026-11-30",
+          "tier": "A",
+          "source_type": "documentation",
+          "authority": "official",
+          "evidence_group": "mistral-clipstral-release",
+          "verification_status": "verified"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "동영상 자료실을 직접 관리하는 편집팀이나 개인 개발자",
+        "reader_benefit": "사진과 영상의 내용으로 찾는 기능을 공개 예제로 검토할 수 있습니다.",
+        "evidence_urls": [
+          "https://mistral.ai/news/mistral-multimodal-embed/",
+          "https://github.com/mistralai/mistral-multimodal-embed",
+          "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        ],
+        "top_eligible": false
+      },
+      "summary": "미스트랄이 문장으로 관련 사진과 영상 조각을 찾는 데 쓸 AI 파일과 예제 코드를 공개했습니다. 자료가 많아 파일 이름만으로 찾기 어려운 사람에게 도움이 될 수 있습니다. 내려받아 쓸 수 있지만 바로 쓰는 앱은 아니며, 한국어 검색 품질은 독립적으로 확인되지 않았습니다. 공개된 예제는 일반 컴퓨터의 기본 처리장치에서도 실행할 수 있다고 안내합니다. 모아 둔 사진이나 영상이 많을 때 얼마나 빠른지는 장비에 따라 달라집니다. 미스트랄은 자사 비교 시험에서 일부 다른 공개 도구보다 검색 성능이 높았다고 밝혔지만, 한국어 자료에서 같은 결과가 나오는지는 확인되지 않았습니다.",
+      "importance": "B"
+    }
+  ],
+  "business_ideas": [],
+  "tools": [
+    {
+      "name": "드리미나 · 시드 오디오 1.5",
+      "type": "영상에 붙일 소리를 만드는 웹 도구",
+      "url": "https://dreamina.capcut.com/ai-model/seedaudio-1-5",
+      "stars": 4,
+      "why_trending": "영상에 맞는 소리를 만들고 목소리·효과음 등을 따로 편집하는 기능을 공개했습니다.",
+      "worth_trying": "한국 계정에 기능이 보인다면 권리를 가진 짧은 영상으로 먼저 시험할 만합니다. 무료 사용량은 확인되지 않았습니다."
+    },
+    {
+      "name": "미스트랄 · 클립스트랄",
+      "type": "사진·영상 검색을 만드는 공개 코드",
+      "url": "https://github.com/mistralai/mistral-multimodal-embed",
+      "stars": 3,
+      "why_trending": "사진과 영상에서 문장에 맞는 장면을 찾는 데 쓸 파일과 예제를 공개했습니다.",
+      "worth_trying": "설치에 익숙하다면 공개 예제로 먼저 시험해 볼 만합니다. 한국어 검색 품질은 확인되지 않았습니다."
+    }
+  ],
+  "community": [
+    {
+      "platform": "Reddit",
+      "mood": "검색 기록에 무엇이 남는지에 대한 우려",
+      "one_line_summary": "8월 레딧 토론에서 구글 검색에 쓴 사진과 음성이 어디에 저장되는지 질문이 나왔습니다. 11월에 발표한 새 설정의 사용 후기는 아닙니다.",
+      "url": "https://www.reddit.com/r/ObscurePatentDangers/comments/1w2j3xj/google_search_services_history_saves_lens_photos/"
+    },
+    {
+      "platform": "Reddit",
+      "mood": "사진 검색 성능에 대한 질문",
+      "one_line_summary": "미스트랄의 새 도구를 공유한 글에서 기존 도구와 실제로 얼마나 차이가 나는지 묻는 댓글이 달렸습니다.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9dfa1/mistralaimistralmultimodalembed1b_hugging_face/"
+    },
+    {
+      "platform": "Reddit",
+      "mood": "새 AI 개발을 늦추는 이유를 두고 의견이 갈림",
+      "one_line_summary": "클로드를 만드는 회사가 차기 AI 훈련을 늦췄다는 보도에, 안전 때문이라는 설명을 어떻게 볼지 의견이 나뉘었습니다. 댓글만으로 회사의 동기를 판단할 수는 없습니다.",
+      "url": "https://www.reddit.com/r/technology/comments/1y9d4nr/anthropic_ceo_amodei_outlines_plan_to_put_speed/"
+    }
+  ],
+  "skill_of_the_day": {
+    "name": "AI에 붙여 넣기 전, 필요한 부분만 남기기",
+    "when_to_use": "업무 메모나 고객 문의를 AI에 요약해 달라고 할 때 씁니다.",
+    "practical_example": "고객 문의에서 이름·연락처·주문 번호를 먼저 빼고, 문의 유형과 원하는 조치만 남겨 요약을 요청합니다. 회사가 허용하는 도구와 자료인지도 먼저 확인합니다.",
+    "prompt_example": "아래에는 개인정보를 제거한 문의 내용만 있습니다. 고객이 겪은 문제, 원하는 조치, 확인이 필요한 내용을 각각 한 줄로 정리해 주세요. 원문에 없는 정보는 추측하지 마세요."
+  },
+  "worth_reading": [
+    {
+      "type": "Paper",
+      "title": "사진·영상 검색 도구 클립스트랄 기술 보고서",
+      "url": "https://www.alphaxiv.org/abs/2611.clipstral-mistral-multimodal-embed-1b",
+      "why_read": "미스트랄이 어떤 자료와 방법으로 사진·영상 검색 성능을 비교했는지 볼 수 있습니다. 회사가 작성한 보고서입니다."
+    },
+    {
+      "type": "GitHub",
+      "title": "클립스트랄 실행 예제",
+      "url": "https://github.com/mistralai/mistral-multimodal-embed",
+      "why_read": "예제 사진과 영상으로 문장 검색이 어떻게 작동하는지 직접 볼 수 있습니다. 설치가 필요합니다."
+    },
+    {
+      "type": "YouTube",
+      "title": "내 구글 계정에서 활동 기록 찾는 방법",
+      "url": "https://www.youtube.com/watch?v=xyUizWBJzvA",
+      "why_read": "구글이 만든 기존 활동 기록 안내 영상입니다. 이번에 발표된 새 설정을 설명하는 영상은 아닙니다."
+    },
+    {
+      "type": "Blog",
+      "title": "구글이 발표한 검색 기록과 AI 훈련 설정",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "why_read": "어떤 서비스의 기록이 대상인지와 제공 일정을 회사 발표에서 바로 확인할 수 있습니다."
+    }
+  ],
+  "todays_insight": "구글, 검색 기록은 남기고 AI 학습에만 쓰지 않는 설정을 내놓습니다 구글이 검색·지도·쇼핑 기록을 계속 저장하되, 앞으로의 기록은 새 답이나 글을 만드는 AI를 훈련하는 데 쓰지 않도록 하는 설정을 발표했습니다. 기록을 다시 찾아보려는 이용자도 저장을 끌 필요 없이 따로 선택할 수 있게 됩니다. 전 세계에 몇 달에 걸쳐 제공되며, 한국 계정에서 언제 보일지는 발표하지 않았습니다.",
+  "build_candidate": null
+}
