@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "date_kst": "2026-12-10",
+  "generated_at": "2026-12-10T09:38:17+09:00",
+  "status": "partial",
+  "warnings": [
+    "검증 기준을 충족한 뉴스는 4건이며, 먼저 볼 소식은 2건입니다. 출처가 약한 소식으로 수를 채우지 않았습니다.",
+    "공개 커뮤니티 신호는 Reddit의 일부 글에 한정됩니다. Hacker News·X·Product Hunt와 국내 사용자 반응은 확인 가능한 자료가 부족했습니다.",
+    "partial_failure: notion_publish — Notion 최신 페이지는 갱신하지 않았습니다. 오늘 자료는 GitHub에서 읽을 수 있습니다."
+  ],
+  "news": [
+    {
+      "event_key": "anthropic-claude-explore-artifacts-beta-2026-12-09",
+      "title": "남이 만든 계산표를 골라 내 일에 맞게 고친다… Claude에 공개 예시 모음",
+      "importance": "A",
+      "one_line_summary": "Claude가 사람들이 만든 계산표나 작은 도구를 둘러보고, 사본을 내 일에 맞게 고칠 수 있는 ‘Explore’를 시험 공개했습니다.",
+      "impact": "웹의 공개 예시는 로그인 없이도 둘러볼 수 있고, 무료 Claude 계정으로도 내 사본을 만들 수 있습니다.",
+      "original_url": "https://claude.com/resources/articles/explore-artifacts",
+      "key_quote": "Explore is in beta on web and desktop.",
+      "quote_translation": "Explore는 웹과 데스크톱에서 시험 운영 중입니다.",
+      "summary": "Anthropic은 12월 9일(발표 현지 날짜) 공개 예시 모음과 조직 안에서 쓰는 예시 모음을 소개했습니다. 공개 예시는 웹과 데스크톱에서 볼 수 있으며, 무료 계정을 포함해 Claude 계정이 있으면 내 사본을 만들어 수정할 수 있습니다. 유럽연합·영국에는 공개 예시 모음이 제공되지 않으며, 한국 계정에서 직접 시험하지는 않았습니다.",
+      "why_it_matters": "빈 화면에서 ‘근무표를 만들어 줘’라고 설명하는 대신, 이미 돌아가는 예시를 열고 필요한 부분만 바꿔 달라고 할 수 있습니다. 팀용과 기업용 요금제에는 조직 전용 모음이 따로 있습니다. 기업용은 관리자가 켜야 합니다.",
+      "industry_mood": {
+        "Reddit": "공개 예시를 가져다 쓰거나 본인이 만든 도구를 공유할지 묻는 글이 있었습니다. 이 글만으로 널리 쓰이기 시작했다고 볼 수는 없습니다."
+      },
+      "outlook": "유용한 예시가 꾸준히 쌓인다면 처음 만드는 시간은 줄어들 수 있습니다. 다만 이번 발표만으로 품질이나 절감 시간은 알 수 없습니다. 회사 안에서 복사하면 원본의 보이는 파일과 저장된 데이터가 따라갈 수 있습니다. Anthropic이 고른 공개 예시의 복사본에는 저장된 데이터가 따라가지 않습니다.",
+      "business_opportunity": "팀 안에서 만든 양식을 다시 쓰는 데는 도움이 될 수 있지만, 국내 소규모 팀이 별도 서비스에 돈을 낼 근거는 확인하지 못했습니다.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Workflow"
+      ],
+      "sources": [
+        {
+          "title": "Find and build on artifacts your coworkers share",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-09",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "anthropic-explore-launch"
+        },
+        {
+          "title": "Claude’s new Explore page will let you find artifacts created by your colleagues",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "publisher": "TechCrunch",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "techcrunch-explore-reporting"
+        },
+        {
+          "title": "Anthropic Launches Claude Explore Beta for Reusing Shared Artifacts",
+          "url": "https://www.unite.ai/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts/",
+          "publisher": "Unite.AI",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "uniteai-explore-reporting"
+        },
+        {
+          "title": "Find and use artifacts in Explore",
+          "url": "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts",
+          "publisher": "Anthropic",
+          "published_at": "2026-12-09",
+          "tier": "A",
+          "source_type": "documentation",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "anthropic-explore-launch"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "계산표나 일정표가 필요한 개인과 팀",
+        "reader_benefit": "공개 예시를 열어 내 목적에 맞는 사본을 만들 수 있습니다.",
+        "evidence_urls": [
+          "https://claude.com/resources/articles/explore-artifacts",
+          "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts"
+        ],
+        "top_eligible": true
+      }
+    },
+    {
+      "event_key": "google-workspace-gemini-agent-phased-rollout-2026-12-09",
+      "title": "회사 메일과 문서를 함께 찾아 답장 초안을 만드는 구글 AI가 나온다",
+      "importance": "A",
+      "one_line_summary": "구글이 회사 메일을 읽고 드라이브에서 관련 문서를 찾아 답장 초안까지 준비하는 업무용 Gemini를 12월 9일부터 순차 제공하기 시작했습니다.",
+      "impact": "메일과 문서를 오가며 자료를 찾는 시간을 줄일 가능성이 있지만, 일반 Gmail 계정이나 모든 회사 계정에 바로 열리는 기능은 아닙니다.",
+      "original_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "key_quote": "This initial rollout excludes Enterprise Starter, Google Workspace for Education, and personal Google One accounts.",
+      "quote_translation": "초기 제공 대상에는 Enterprise Starter, 교육용 Google Workspace, 개인용 Google One 계정이 포함되지 않습니다.",
+      "summary": "새로 가입한 유료 Workspace Business Standard·Plus는 Gmail 같은 업무 화면 안이나 별도 앱에서 순차 이용할 수 있습니다. Business Starter는 처음에 별도 웹·모바일 화면만 해당합니다. 이미 가입한 대상 고객은 앞으로 몇 주에 걸쳐 열립니다. 구글은 전 세계 순차 제공이라고 밝혔지만, 한국의 개별 계정에 언제 표시되는지는 확인하지 못했습니다.",
+      "why_it_matters": "거래처 메일 한 통을 받은 뒤 드라이브를 뒤져 자료를 찾는 작업을 한 화면에서 맡길 수 있습니다. AI가 만든 답장은 근거 문서와 숫자를 확인한 뒤 보내는 것이 좋습니다. 기존 계정에서 아직 보이지 않는다고 추가 결제가 필요하다는 뜻은 아닙니다.",
+      "industry_mood": {
+        "Reddit": "한 소개 글은 회사용 기능이라는 점을 짚었습니다. 한국 사용자 후기나 실제 시간 절감은 확인하지 못했습니다."
+      },
+      "outlook": "반복 업무를 담당하는 별도 AI 도우미 ‘minis’는 일부 고객이 먼저 써 보는 단계입니다. 지금 모든 고객이 쓸 수 있는 기능으로 보지 않았습니다.",
+      "business_opportunity": "기존 회사 도구 안에서 바로 제공되는 기능입니다. 별도 서비스를 살 만큼 반복되는 국내 불편은 확인하지 못했습니다.",
+      "tags": [
+        "Google",
+        "Gemini",
+        "Workflow"
+      ],
+      "sources": [
+        {
+          "title": "Introducing the Gemini agent and minis in Google Workspace",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "publisher": "Google Workspace",
+          "published_at": "2026-12-09",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "google-workspace-dec9"
+        },
+        {
+          "title": "Scaling the Gemini agent for every business",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+          "publisher": "Google Cloud",
+          "published_at": "2026-12-09",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "google-workspace-dec9"
+        },
+        {
+          "title": "Exclusive: Google’s business AI agent can tap OpenAI, Anthropic models",
+          "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+          "publisher": "Axios",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "axios-gemini-reporting"
+        },
+        {
+          "title": "Google's new Gemini minis can work alongside your team",
+          "url": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-minis-can-work-alongside-your-team",
+          "publisher": "Android Central",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "android-central-gemini-reporting"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "회사 Gmail과 드라이브를 쓰는 소규모 팀",
+        "reader_benefit": "요금제와 제공 순서를 보고 지금 업무 화면에서 쓸 수 있는지 가늠할 수 있습니다.",
+        "evidence_urls": [
+          "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+        ],
+        "top_eligible": true
+      }
+    },
+    {
+      "event_key": "openai-chatgpt-dot-email-availability-2026-12-08",
+      "title": "ChatGPT에 메일을 전달해 일을 맡길 수 있다… 일부 유료 계정부터",
+      "importance": "B",
+      "one_line_summary": "OpenAI가 ChatGPT 안의 개인 AI 도우미 ‘Dot’에 메일 주소를 만들어, 받은 청구서나 일정 메일을 전달하고 작업을 맡기는 기능을 제공하기 시작했습니다.",
+      "impact": "메일함 전체를 연결하지 않아도 선택한 메일을 처리하게 할 수 있지만, 다른 사람을 참조에 넣으면 AI가 그 사람에게도 답장할 수 있습니다.",
+      "original_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "key_quote": "You don’t need to connect your inbox to ChatGPT.",
+      "quote_translation": "메일함을 ChatGPT에 연결할 필요는 없습니다.",
+      "summary": "12월 8일(발표 현지 날짜) 시작한 순차 제공 소식입니다. 계정에 등록한 이메일에서 메일이나 첨부파일을 보내 일을 맡길 수 있습니다. OpenAI가 밝힌 초기 전 세계 제공 대상은 Pro·Business이며, Enterprise는 시험 제공 기간에 관리자가 켜야 합니다. Plus와 한국 개별 계정의 이용 시점은 확인하지 못했습니다.",
+      "why_it_matters": "여러 견적을 정리할 때 필요한 메일만 골라 보낼 수 있습니다. 다른 사람을 참조에 넣으면 그 사람에게도 답장이 갈 수 있으며, OpenAI 도움말은 요청을 잘못 알아듣거나 예상보다 일찍 답할 수 있다고 안내합니다.",
+      "industry_mood": {
+        "Reddit": "개인 도우미의 메일 주소를 만드는 법과 어느 주소에서 지시할 수 있는지 정리한 글이 올라왔습니다. 비슷한 안내 글은 한 신호로 봤으며, 실제 사용 후기 규모는 모릅니다."
+      },
+      "outlook": "다른 사람에게 보내기 전에 검토하려면 상대를 참조에 넣지 말고, 도우미에게만 전달해 발송하지 말고 초안을 달라고 하세요. OpenAI는 보낸 본문과 첨부파일을 ChatGPT 대화처럼 취급한다고 설명합니다.",
+      "business_opportunity": "메일로 받은 자료를 정리하는 필요는 보이지만, 한국의 1~3인 팀이 별도 도구를 살 정도로 자주 겪는 문제인지는 확인하지 못했습니다.",
+      "tags": [
+        "OpenAI",
+        "Agent",
+        "Workflow"
+      ],
+      "sources": [
+        {
+          "title": "Set up and use your dot’s email",
+          "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-08",
+          "tier": "A",
+          "source_type": "documentation",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "openai-dotmail"
+        },
+        {
+          "title": "ChatGPT release notes — Email your dot",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publisher": "OpenAI",
+          "published_at": "2026-12-08",
+          "tier": "A",
+          "source_type": "documentation",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "openai-dotmail"
+        },
+        {
+          "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
+          "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/",
+          "publisher": "9to5Mac",
+          "published_at": "2026-12-08",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "9to5mac-dotmail"
+        },
+        {
+          "title": "OpenAI、AIエージェント「dots」にメールアドレス　メールで作業依頼",
+          "url": "https://www.watch.impress.co.jp/docs/news/2163316.html",
+          "publisher": "Impress Watch",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "impress-watch-dotmail"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "direct_use",
+        "gate": "pass",
+        "affected_reader": "메일로 받은 견적이나 일정표를 정리하는 ChatGPT 유료 사용자",
+        "reader_benefit": "어떤 계정에서 메일을 보낼 수 있는지, 답장이 누구에게 가는지 알 수 있습니다.",
+        "evidence_urls": [
+          "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ],
+        "top_eligible": false
+      }
+    },
+    {
+      "event_key": "uk-cma-meta-whatsapp-rival-ai-investigation-2026-12-09",
+      "title": "왓츠앱이 경쟁사 AI를 막았나… 영국 당국이 조사에 나섰다",
+      "importance": "B",
+      "one_line_summary": "영국 경쟁 당국이 왓츠앱에서 메타의 AI는 쉽게 쓰게 하면서 다른 회사 AI의 접근은 제한했는지 조사하기 시작했습니다.",
+      "impact": "메신저 안에서 어떤 회사의 AI를 선택할 수 있는지가 쟁점입니다. 조사 개시만으로 영국이나 한국의 앱 이용 조건이 바뀐 것은 아닙니다.",
+      "original_url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+      "key_quote": "whether Meta has imposed restrictions on rival AI agents being used via WhatsApp",
+      "quote_translation": "메타가 왓츠앱에서 경쟁사 AI 도우미의 이용을 제한했는지",
+      "summary": "영국 경쟁 당국은 12월 9일 정식 조사에 착수했습니다. 조사 중에도 경쟁사가 접근할 수 있게 임시 조치를 내리는 방안을 검토하고 있습니다. 위법 판정이나 임시 조치가 발표된 것은 아니며, 이번 조사는 한국에 적용되는 결정이 아닙니다.",
+      "why_it_matters": "메신저에서 어떤 AI를 쓸 수 있는지가 앱 운영사의 결정에 따라 달라질 수 있다는 사례입니다. 한국 이용자가 지금 앱이나 요금제를 바꿀 이유가 생긴 것은 아닙니다.",
+      "industry_mood": {
+        "Other": "공식 발표와 Reuters·AP 보도를 확인했지만, 한국 사용자의 반응을 판단할 공개 자료는 부족했습니다."
+      },
+      "outlook": "영국 당국이 실제 임시 조치를 확정할지, 그 조치가 영국 외 시장으로 이어질지는 아직 알 수 없습니다.",
+      "business_opportunity": "조사 절차를 지켜볼 사안입니다. 한국 소규모 팀에 바로 적용될 출시 기회는 확인되지 않았습니다.",
+      "tags": [
+        "Meta",
+        "Agent",
+        "AI Regulation"
+      ],
+      "sources": [
+        {
+          "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "publisher": "UK Competition and Markets Authority",
+          "published_at": "2026-12-09",
+          "tier": "A",
+          "source_type": "official_blog",
+          "authority": "official",
+          "verification_status": "verified",
+          "evidence_group": "cma-meta-whatsapp"
+        },
+        {
+          "title": "Britain probes Meta over access for rival AI agents on WhatsApp",
+          "url": "https://uk.marketscreener.com/news/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp-ce7850dbdb8bf725",
+          "publisher": "Reuters",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "reuters-cma-whatsapp"
+        },
+        {
+          "title": "Meta faces UK investigation into restrictions for third-party AI agents on WhatsApp",
+          "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0",
+          "publisher": "Associated Press",
+          "published_at": "2026-12-09",
+          "tier": "B",
+          "source_type": "article",
+          "authority": "independent",
+          "verification_status": "corroborated",
+          "evidence_group": "ap-cma-whatsapp"
+        }
+      ],
+      "audience_relevance": {
+        "method": "personal_reader_v1",
+        "category": "personal_context",
+        "gate": "pass",
+        "affected_reader": "메신저 안에서 AI를 고르고 싶은 사용자",
+        "reader_benefit": "영국 조사와 한국에서 실제로 달라진 것을 구분할 수 있습니다.",
+        "evidence_urls": [
+          "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "https://uk.marketscreener.com/news/britain-probes-meta-over-access-for-rival-ai-agents-on-whatsapp-ce7850dbdb8bf725"
+        ],
+        "top_eligible": false
+      }
+    }
+  ],
+  "business_ideas": [],
+  "tools": [
+    {
+      "name": "Claude Explore",
+      "type": "공개 양식·작은 도구 모음",
+      "url": "https://claude.ai/explore",
+      "stars": 4,
+      "why_trending": "다른 사람이 만든 예시를 보고 내 사본을 만들 수 있게 됐습니다.",
+      "worth_trying": "무료 계정에서 공개 예시가 보이면 가상의 숫자로 계산표부터 바꿔 보세요. 회사 자료는 처음부터 넣지 않는 편이 좋습니다."
+    },
+    {
+      "name": "Google Workspace Gemini",
+      "type": "회사 메일·문서에서 일하는 AI",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "stars": 3,
+      "why_trending": "회사 메일과 드라이브 자료를 함께 참고해 한 번에 초안까지 만들 수 있게 순차 제공 중입니다.",
+      "worth_trying": "대상 업무 계정에서 기능이 보이면 내부에 보낼 자료의 초안부터 써 보세요."
+    },
+    {
+      "name": "ChatGPT Dot 이메일",
+      "type": "메일로 일을 맡기는 개인 AI",
+      "url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "stars": 3,
+      "why_trending": "메일함 전체를 연결하지 않고 선택한 메일과 첨부파일을 보낼 수 있습니다.",
+      "worth_trying": "지원 계정이라면 가상의 일정 메일을 도우미에게만 보내고, 답장은 초안으로만 돌려 달라고 요청해 보세요."
+    }
+  ],
+  "community": [
+    {
+      "platform": "Reddit",
+      "mood": "공유와 재사용에 관심",
+      "one_line_summary": "Claude 이용자 공간에서 다른 사람이 만든 도구를 써 보거나 자기 것을 올릴지 묻는 글이 나왔습니다.",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygzoxe/claude_claude_is_launching_a_new_explore_page_for/"
+    },
+    {
+      "platform": "Reddit",
+      "mood": "어떤 계정이 되는지 확인",
+      "one_line_summary": "업무용 Gemini를 소개한 글에서는 일반 이용자용 Gemini 앱에 같은 기능이 발표되지 않았다는 점을 짚었습니다.",
+      "url": "https://www.reddit.com/r/GeminiAI/comments/1ygtsdm/google_is_rolling_out_gemini_agent_and_introduces/"
+    },
+    {
+      "platform": "Reddit",
+      "mood": "새 설정을 알아보는 중",
+      "one_line_summary": "ChatGPT 도우미의 주소를 만드는 법과 참조에 넣으면 무슨 일이 생기는지 안내한 글이 올라왔습니다.",
+      "url": "https://www.reddit.com/r/DotsAI/comments/1ygkr3z/chatgpt_dotmail_how_to_set_up_and_use_your/"
+    }
+  ],
+  "skill_of_the_day": {
+    "name": "AI에게 ‘초안만 쓰고 보내지 마’라고 부탁하는 법",
+    "when_to_use": "거래처 답장이나 팀 공지를 AI에게 맡길 때, 다른 사람에게 전송되기 전에 내용부터 확인하고 싶을 때 씁니다.",
+    "practical_example": "받은 일정 안내를 AI에 전달할 때 받는 사람은 AI 하나만 두고, 개인 전화번호 같은 필요 없는 정보는 지웁니다. 초안이 오면 장소·시간을 원문과 비교한 뒤 내가 보냅니다.",
+    "prompt_example": "첨부한 안내를 바탕으로 일정 확인 답장 초안만 작성해 줘. 메일은 보내지 말고 이 대화에만 초안을 보여 줘. 장소와 시간은 원문 그대로 쓰고, 원문에 없으면 ‘확인 필요’로 남겨 줘."
+  },
+  "worth_reading": [
+    {
+      "type": "Paper",
+      "title": "AI는 웹에서 사무 일을 어디까지 해낼까?",
+      "url": "https://arxiv.org/abs/2403.07718",
+      "why_read": "업무용 웹 화면에서 생기는 33가지 일을 골라 AI를 시험했습니다. 예전 연구이므로 지금 제품의 성적표로 읽기보다 어떤 일을 시험했는지 보는 데 유용합니다."
+    },
+    {
+      "type": "GitHub",
+      "title": "구글 문서·표의 반복 작업 예제",
+      "url": "https://github.com/googleworkspace/apps-script-samples",
+      "why_read": "구글이 공개한 코드 예제입니다. 메일과 문서를 자동으로 다루는 작업을 직접 만들고 싶을 때 출발점으로 볼 만합니다."
+    },
+    {
+      "type": "YouTube",
+      "title": "Claude 예시 모음에서 내 사본 만들기",
+      "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+      "why_read": "Anthropic의 영어 소개 영상입니다. 예시를 찾아 열고 고치는 순서를 화면으로 볼 수 있습니다."
+    },
+    {
+      "type": "Blog",
+      "title": "회사 Gmail에서 구글 AI가 어디까지 일하는지",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "why_read": "업무 화면에서 할 수 있는 일과 요금제별 제공 범위를 구글 설명에서 직접 확인할 수 있습니다."
+    }
+  ],
+  "todays_insight": "빈 화면 대신 남이 만든 양식에서 시작할 수 있습니다. Claude의 공개 예시 모음에서 계산표나 작은 도구를 골라 내 일에 맞게 고칠 수 있게 됐습니다. 회사 안에서 공유된 양식은 원래 파일이나 데이터가 따라올 수 있어, 공개 예시와 같은 조건은 아닙니다.",
+  "build_candidate": null
+}
